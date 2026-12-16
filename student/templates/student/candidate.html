@@ -1,0 +1,94 @@
+{% extends 'student/base.html' %}
+
+{% block left-content %}
+    <h2 class="mb-4">Candidate Detail</h2>
+
+    <div class="card mb-4">
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-4 text-center mb-3">
+                    {% if candidate.profile_image %}
+                        <img src="{{ candidate.profile_image.url }}"
+                             alt="{{ candidate.name }}"
+                             class="img-fluid rounded"
+                             style="max-height: 250px;">
+                    {% else %}
+                        <p class="text-muted">No image uploaded</p>
+                    {% endif %}
+                </div>
+
+                <div class="col-md-8">
+                    <table class="table table-bordered table-striped">
+                        <tbody>
+                            <tr>
+                                <th scope="row" style="width: 35%;">ID</th>
+                                <td>{{ candidate.id }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Name</th>
+                                <td>{{ candidate.name }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Date of Birth</th>
+                                <td>{{ candidate.dob }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Gender</th>
+                                <td>{{ candidate.gender }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Locality</th>
+                                <td>{{ candidate.locality }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">City</th>
+                                <td>{{ candidate.city }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">PIN Code</th>
+                                <td>{{ candidate.pin }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">State</th>
+                                <td>{{ candidate.state }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Mobile</th>
+                                <td>{{ candidate.mobile }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Email</th>
+                                <td>{{ candidate.email }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Job City</th>
+                                <td>{{ candidate.job_city }}</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">My File</th>
+                                <td>
+                                    {% if candidate.my_file %}
+                                        <a href="{{ candidate.my_file.url }}" target="_blank"
+                                           class="btn btn-sm btn-outline-primary">
+                                            Download / View File
+                                        </a>
+                                    {% else %}
+                                        <span class="text-muted">No file uploaded</span>
+                                    {% endif %}
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <a href="{% url 'home' %}" class="btn btn-secondary">
+                        &larr; Back to Home
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock left-content %}
+
+{% block right-content %}
+    {# khali override — base ka default right box nahi aayega #}
+{% endblock right-content %}
