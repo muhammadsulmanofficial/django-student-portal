@@ -9,7 +9,7 @@ A dynamic Student Portal built with **Python and Django**, where users can submi
 Users can enter their personal information, contact details, preferred job cities, and upload optional files.
 
 <p align="center">
-  <img src="project-screenshots/student_form.PNG" width="900" alt="Student Registration Form">
+  <img src="project-screenshots/student_form.png" width="900" alt="Student Registration Form">
 </p>
 
 ---
@@ -19,7 +19,7 @@ Users can enter their personal information, contact details, preferred job citie
 Django handles server-side form validation to ensure that users submit valid and correct information.
 
 <p align="center">
-  <img src="project-screenshots/student_validation.PNG" width="900" alt="Student Form Validation">
+  <img src="project-screenshots/student_validation.png" width="900" alt="Student Form Validation">
 </p>
 
 ---
@@ -29,7 +29,7 @@ Django handles server-side form validation to ensure that users submit valid and
 Displays the complete information of a selected candidate, including personal details, contact information, preferred job cities, and uploaded profile image.
 
 <p align="center">
-  <img src="project-screenshots/candidate_detail.PNG" width="900" alt="Candidate Detail">
+  <img src="project-screenshots/candidate_detail.png" width="900" alt="Candidate Detail">
 </p>
 
 ---
@@ -39,7 +39,7 @@ Displays the complete information of a selected candidate, including personal de
 Demonstrates how uploaded profile images and additional documents are handled and stored in separate folders inside Django's media directory.
 
 <p align="center">
-  <img src="project-screenshots/user_files_handle.PNG" width="900" alt="User Files Handling">
+  <img src="project-screenshots/user_files_handle.png" width="900" alt="User Files Handling">
 </p>
 
 ---
