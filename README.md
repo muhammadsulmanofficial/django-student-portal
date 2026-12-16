@@ -9,7 +9,7 @@ A dynamic Student Portal built with **Python and Django**, where users can submi
 Users can enter their personal information, contact details, preferred job cities, and upload optional files.
 
 <p align="center">
-  <img src="project-screenshots/student_form.png" width="900" alt="Student Registration Form">
+  <img src="project-screenshots/student_validation.png" width="900" alt="Student Registration Form">
 </p>
 
 ---
@@ -19,7 +19,7 @@ Users can enter their personal information, contact details, preferred job citie
 Django handles server-side form validation to ensure that users submit valid and correct information.
 
 <p align="center">
-  <img src="project-screenshots/student_validation.png" width="900" alt="Student Form Validation">
+  <img src="project-screenshots/student_form.png" width="900" alt="Student Form Validation">
 </p>
 
 ---
